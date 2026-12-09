@@ -1,0 +1,10 @@
+{
+    "Customers": true,
+    "Dashboard": true,
+    "Leads": true,
+    "Users": true,
+    "Activities": true,
+    "Invoices": true,
+    "Payments": true,
+    "Settings": true
+}
