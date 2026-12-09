@@ -1,0 +1,15 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 5
+    paths:
+        - app
+        - Modules/Activities/app
+        - Modules/Customers/app
+        - Modules/Dashboard/app
+        - Modules/Invoices/app
+        - Modules/Leads/app
+        - Modules/Payments/app
+        - Modules/Settings/app
+        - Modules/Users/app

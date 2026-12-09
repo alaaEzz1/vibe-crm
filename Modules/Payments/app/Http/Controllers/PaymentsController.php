@@ -20,7 +20,7 @@ class PaymentsController extends Controller
      */
     public function create()
     {
-        return view('payments::create');
+        abort(501);
     }
 
     /**
@@ -33,7 +33,7 @@ class PaymentsController extends Controller
      */
     public function show($id)
     {
-        return view('payments::show');
+        abort(501);
     }
 
     /**
@@ -41,7 +41,7 @@ class PaymentsController extends Controller
      */
     public function edit($id)
     {
-        return view('payments::edit');
+        abort(501);
     }
 
     /**

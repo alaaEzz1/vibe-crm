@@ -20,7 +20,7 @@ class UsersController extends Controller
      */
     public function create()
     {
-        return view('users::create');
+        abort(501);
     }
 
     /**
@@ -33,7 +33,7 @@ class UsersController extends Controller
      */
     public function show($id)
     {
-        return view('users::show');
+        abort(501);
     }
 
     /**
@@ -41,7 +41,7 @@ class UsersController extends Controller
      */
     public function edit($id)
     {
-        return view('users::edit');
+        abort(501);
     }
 
     /**

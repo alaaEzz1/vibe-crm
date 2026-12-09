@@ -20,7 +20,7 @@ class SettingsController extends Controller
      */
     public function create()
     {
-        return view('settings::create');
+        abort(501);
     }
 
     /**
@@ -33,7 +33,7 @@ class SettingsController extends Controller
      */
     public function show($id)
     {
-        return view('settings::show');
+        abort(501);
     }
 
     /**
@@ -41,7 +41,7 @@ class SettingsController extends Controller
      */
     public function edit($id)
     {
-        return view('settings::edit');
+        abort(501);
     }
 
     /**

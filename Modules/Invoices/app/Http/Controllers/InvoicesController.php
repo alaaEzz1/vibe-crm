@@ -20,7 +20,7 @@ class InvoicesController extends Controller
      */
     public function create()
     {
-        return view('invoices::create');
+        abort(501);
     }
 
     /**
@@ -33,7 +33,7 @@ class InvoicesController extends Controller
      */
     public function show($id)
     {
-        return view('invoices::show');
+        abort(501);
     }
 
     /**
@@ -41,7 +41,7 @@ class InvoicesController extends Controller
      */
     public function edit($id)
     {
-        return view('invoices::edit');
+        abort(501);
     }
 
     /**

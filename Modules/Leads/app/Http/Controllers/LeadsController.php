@@ -20,7 +20,7 @@ class LeadsController extends Controller
      */
     public function create()
     {
-        return view('leads::create');
+        abort(501);
     }
 
     /**
@@ -33,7 +33,7 @@ class LeadsController extends Controller
      */
     public function show($id)
     {
-        return view('leads::show');
+        abort(501);
     }
 
     /**
@@ -41,7 +41,7 @@ class LeadsController extends Controller
      */
     public function edit($id)
     {
-        return view('leads::edit');
+        abort(501);
     }
 
     /**

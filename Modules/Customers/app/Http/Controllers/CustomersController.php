@@ -20,7 +20,7 @@ class CustomersController extends Controller
      */
     public function create()
     {
-        return view('customers::create');
+        abort(501);
     }
 
     /**
@@ -33,7 +33,7 @@ class CustomersController extends Controller
      */
     public function show($id)
     {
-        return view('customers::show');
+        abort(501);
     }
 
     /**
@@ -41,7 +41,7 @@ class CustomersController extends Controller
      */
     public function edit($id)
     {
-        return view('customers::edit');
+        abort(501);
     }
 
     /**

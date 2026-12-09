@@ -20,7 +20,7 @@ class ActivitiesController extends Controller
      */
     public function create()
     {
-        return view('activities::create');
+        abort(501);
     }
 
     /**
@@ -33,7 +33,7 @@ class ActivitiesController extends Controller
      */
     public function show($id)
     {
-        return view('activities::show');
+        abort(501);
     }
 
     /**
@@ -41,7 +41,7 @@ class ActivitiesController extends Controller
      */
     public function edit($id)
     {
-        return view('activities::edit');
+        abort(501);
     }
 
     /**

@@ -20,7 +20,7 @@ class DashboardController extends Controller
      */
     public function create()
     {
-        return view('dashboard::create');
+        abort(501);
     }
 
     /**
@@ -33,7 +33,7 @@ class DashboardController extends Controller
      */
     public function show($id)
     {
-        return view('dashboard::show');
+        abort(501);
     }
 
     /**
@@ -41,7 +41,7 @@ class DashboardController extends Controller
      */
     public function edit($id)
     {
-        return view('dashboard::edit');
+        abort(501);
     }
 
     /**
