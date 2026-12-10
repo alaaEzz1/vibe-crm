@@ -74,4 +74,6 @@ Root `phpunit.xml` discovers `Modules/*/tests/Unit` and `Modules/*/tests/Feature
 
 ## Decisions pending approval
 
-The structure and binding location above are approved. Domain-specific module responsibilities/boundaries, individual repository contracts, and business behavior remain pending approval. Do not infer those decisions from generated files or installed packages.
+The structure, binding location and responsibilities in [MODULES.md](MODULES.md) are approved for this training project. All 14 scaffolds are preserved: 13 enabled, WhatsApp disabled. Roles and permissions belong to Users; Dashboard owns presentation and Reports owns read-only reporting logic.
+
+Cross-module collaboration must use approved public contracts and remain acyclic. MODULES.md lists business collaborators, not code dependency directions. Do not introduce reciprocal imports or access another module's internals. Concrete contracts, dependency directions for coupled workflows, orchestration and transaction boundaries remain pending design/approval. Scaffold generation authorizes no business schemas or behavior.

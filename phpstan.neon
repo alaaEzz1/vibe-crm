@@ -9,7 +9,13 @@ parameters:
         - Modules/Customers/app
         - Modules/Dashboard/app
         - Modules/Invoices/app
+        - Modules/Installments/app
         - Modules/Leads/app
         - Modules/Payments/app
+        - Modules/Quotations/app
+        - Modules/Reports/app
+        - Modules/Services/app
         - Modules/Settings/app
+        - Modules/Subscriptions/app
         - Modules/Users/app
+        - Modules/WhatsApp/app

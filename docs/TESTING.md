@@ -4,6 +4,10 @@ Apply alongside [global instructions](../AGENTS.md).
 
 ## Tests
 
+- Existing PHPUnit globs discover `Modules/*/tests/Unit` and `Modules/*/tests/Feature` across all 14 scaffolds, including disabled modules. Coverage sources include `Modules/*/app`; no XML change is needed.
+- Scaffold tests verify all 13 enabled modules' index view registration and HTTP 501 create/show/edit placeholders, and disabled WhatsApp's preserved files and absent provider, view namespace and routes. Its inactive controller index is also an HTTP 501 placeholder because its namespace is intentionally unregistered.
+- Larastan explicitly includes root application code and every module application directory, including disabled WhatsApp. New approved modules must be added to analysis paths.
+
 - Use PHPUnit and meaningful tests for new functionality.
 - Cover successful and unsuccessful scenarios, validation, authorization, business rules, and edge cases.
 - Test database constraints where relevant; never use production databases for testing.

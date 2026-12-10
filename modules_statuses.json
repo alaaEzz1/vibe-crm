@@ -6,5 +6,11 @@
     "Activities": true,
     "Invoices": true,
     "Payments": true,
-    "Settings": true
+    "Settings": true,
+    "Services": true,
+    "Subscriptions": true,
+    "Quotations": true,
+    "WhatsApp": false,
+    "Installments": true,
+    "Reports": true
 }
